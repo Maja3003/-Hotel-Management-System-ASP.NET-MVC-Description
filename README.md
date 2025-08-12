@@ -110,11 +110,11 @@ A comprehensive ASP.NET Core MVC web application designed for hotel management, 
 - Room filtering to support user personalization and search convenience.
 
 ## Technologies Used
+- **Frontend**: Razor Views, HTML5, CSS3, JavaScript
 - **Backend**: ASP.NET Core MVC, Entity Framework Core
 - **Authentication**: ASP.NET Core Identity
-- **Frontend**: Razor Views, HTML5, CSS3, JavaScript
 - **Database**: SQL Server (via EF Core)
-- **Miscellaneous**: TempData, ViewBag/ViewData for UX feedback, responsive design placeholders
+- **Other**: TempData, ViewBag/ViewData for UX feedback, responsive design placeholders
 
 ## Possible Improvements
 - **Unit & Integration Tests**: Improve test coverage for models and controller logic.
